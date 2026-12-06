@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!-- Engineered & Customized by Sanjib Chowdhury -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="author" content="Sanjib Chowdhury" />
+  <title>Animated ASCII Portrait by Sanjib</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-creator="Sanjib Chowdhury">
+  <canvas id="portrait" aria-label="An animated portrait drawn with ASCII characters"></canvas>
+
+  <!-- Shown only when no photo is embedded yet -->
+  <div id="welcome" hidden>
+    <h1>Animated ASCII Portrait</h1>
+    <p>Deconstruct your photo into living code, motion, and sound.<br />
+       100% local in your browser — zero uploads, pure privacy.</p>
+    <label class="button">Choose a photo<input id="picker" type="file" accept="image/*" hidden /></label>
+    <p class="small">or drop one anywhere on this page</p>
+  </div>
+
+ <!-- Floating Control Bar -->
+  <div id="controls">
+    <label class="ctrl-item" title="Slide right for ultra-sharp detail">
+      <span>Clarity</span>
+      <input id="claritySlider" type="range" min="6" max="13.5" step="0.5" value="12" />
+    </label>
+    <label class="ctrl-btn">
+      🎵 Song
+      <input id="audioPicker" type="file" accept="audio/*" hidden />
+    </label>
+    <button id="playBtn" class="ctrl-btn" disabled>▶ Play</button>
+    <button id="savePngBtn" class="ctrl-btn" disabled title="Download High-Res Snapshot">📸 Take Snap</button>
+  </div>
+
+  <div id="toast" hidden></div>
+
+  <footer id="footer">
+    <div class="avatar-wrap">
+      <img src="my image.jpeg" alt="Sanjib Chowdhury" class="footer-avatar" />
+    </div>
+    <span>Made by <b>Sanjib Chowdhury</b></span>
+  </footer>
+
+  <script src="portrait.js"></script>
+  <!-- Your own photo + settings (created by tools/embed-photo.js, never committed) -->
+  <script src="my-portrait.js" onerror="this.remove()"></script>
+  <script src="animated-ascii.js"></script>
+</body>
+</html>
