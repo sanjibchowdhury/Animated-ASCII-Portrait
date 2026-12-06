@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ✨ Animated ASCII Portrait (Upgraded)
 
 Turn any photo into a **living, high-clarity portrait made of glowing ASCII characters**: it
@@ -24,3 +25,7 @@ server, and **your photo and audio never leave your computer**.
 2. In a terminal, run:
    ```bash
    node tools/embed-photo.js my-photo.jpg
+=======
+# Animated-ASCII-Portrait
+A project that transforms portraits into animated ASCII art using text characters.
+>>>>>>> c9818bf8952e431df87ae8853d46cf53a3045676
